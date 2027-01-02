@@ -31,8 +31,8 @@ importers:
         specifier: 12.1.4
         version: 12.1.4(rollup@4.59.0)(tslib@2.8.1)(typescript@5.9.2)
       '@sebbo2002/semantic-release-jsr':
-        specifier: 4.0.1
-        version: 4.0.1
+        specifier: 5.0.0
+        version: 5.0.0
       '@semantic-release/changelog':
         specifier: 7.0.0
         version: 7.0.0(semantic-release@26.0.1)
@@ -1591,8 +1591,8 @@ packages:
   '@rtsao/scc@1.1.0':
     resolution: {integrity: sha512-zt6OdqaDoOnJ1ZYsCYGt9YmWzDXl4vQdKTyJev62gFhRGKdx7mcT54V9KIjg+d2wi9EXsPvAPKe7i7WjfVWB8g==}
 
-  '@sebbo2002/semantic-release-jsr@4.0.1':
-    resolution: {integrity: sha512-W/qrTW6/JfSvfS3YKxX0GGaekYtObJKYRkACfu2/3lBT5iTp1ZnTOoFpNus8JuwGLPVy4oB5M+LEhHzYjn5lHQ==}
+  '@sebbo2002/semantic-release-jsr@5.0.0':
+    resolution: {integrity: sha512-liFdPDOiqyyay6GYcn1142M+ebKDNOeVtuFHp6fEybIPjfL9TImp/BFmCXCCYYelUN5yASBnfwvLdJd8w2+4XQ==}
     engines: {node: 22 || >=24.0.0}
 
   '@sec-ant/readable-stream@0.4.1':
@@ -3873,8 +3873,8 @@ packages:
   jsonfile@6.1.0:
     resolution: {integrity: sha512-5dgndWOriYSm5cnYaJNhalLNDKOqFwyDB/rr1E9ZsGciGvKPs8R2xYGCacuf3z6K1YKDz182fd+fY3cn3pMqXQ==}
 
-  jsr@0.14.3:
-    resolution: {integrity: sha512-PGxnDepx7vwJoZQe2SHbyBiFfpGwsOKmX4kn/wZZqfMafV7fjXqTxSaX6lp9QHYkSTLKkER+P/wmrZY3gVJNzg==}
+  jsr@0.16.1:
+    resolution: {integrity: sha512-a2BCF8RTDRmyijQfMIulEuzqNVFvUxKm7MgCijtNMuapV2O5qeI59ifvxH1+iQ6jcsFAkJXsxOlwrnGP11lFVw==}
     hasBin: true
 
   jsx-ast-utils@3.3.5:
@@ -4015,6 +4015,7 @@ packages:
   marked-terminal@7.3.0:
     resolution: {integrity: sha512-t4rBvPsHc57uE/2nJOLmMbZCQ4tgAccAED3ngXQqW6g+TxA488JzJ+FK3lQkzBQOI1mRV/r/Kq+1ZlJ4D0owQw==}
     engines: {node: '>=16.0.0'}
+    deprecated: Contains a bug, please upgrade to 7.3.1
     peerDependencies:
       marked: '>=1 <16'
 
@@ -4891,10 +4892,6 @@ packages:
     resolution: {integrity: sha512-nVDjgiPeiYuHtq4sjiJJVnq9i7zyXMFNGFL8MU0GWQLE0EPq98fTogh5RzHPvqxltnezmQ8QfiYZ100DFXyPQw==}
     engines: {node: '>=26.13'}
     hasBin: true
-
-  semiver@1.1.0:
-    resolution: {integrity: sha512-QNI2ChmuioGC1/xjyYwyZYADILWyW6AmS1UH6gDj/SFUUUS4MBAWs/7mxnkRPc/F4iHezDP+O8t0dO8WHiEOdg==}
-    engines: {node: '>=6'}
 
   semver-regex@4.0.5:
     resolution: {integrity: sha512-hunMQrEy1T6Jr2uEVjrAIqjwWcQTgOAcIM52C8MY1EZSD3DDNft04XzvYKPqjED65bNVVko0YI38nYeEHCX3yw==}
@@ -6742,10 +6739,10 @@ snapshots:
   '@rtsao/scc@1.1.0':
     optional: true
 
-  '@sebbo2002/semantic-release-jsr@4.0.1':
+  '@sebbo2002/semantic-release-jsr@5.0.0':
     dependencies:
       '@semantic-release/error': 4.0.0
-      jsr: 0.14.3
+      jsr: 0.16.1
 
   '@sec-ant/readable-stream@0.4.1': {}
 
@@ -9495,10 +9492,9 @@ snapshots:
     optionalDependencies:
       graceful-fs: 4.2.11
 
-  jsr@0.14.3:
+  jsr@0.16.1:
     dependencies:
       node-stream-zip: 1.15.0
-      semiver: 1.1.0
 
   jsx-ast-utils@3.3.5:
     dependencies:
@@ -10636,8 +10632,6 @@ snapshots:
       yargs: 18.0.0
     transitivePeerDependencies:
       - supports-color
-
-  semiver@1.1.0: {}
 
   semver-regex@4.0.5: {}
 
